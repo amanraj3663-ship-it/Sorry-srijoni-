@@ -4,78 +4,118 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sorry My Love ❤️</title>
+
 <style>
 body{
   margin:0;
-  font-family:Segoe UI, sans-serif;
-  background:linear-gradient(135deg,#ff758c,#ff7eb3);
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg,#ff758c,#ff7eb3);
   overflow:hidden;
 }
+
 .card{
   background:white;
-  padding:35px;
-  border-radius:22px;
   max-width:520px;
-  margin:8% auto;
+  margin:10vh auto;
+  padding:35px;
+  border-radius:25px;
   text-align:center;
   box-shadow:0 20px 45px rgba(0,0,0,0.3);
 }
-h1{color:#ff4b6e;}
-.name{font-size:1.2rem;font-weight:600;color:#ff4b6e;}
-p{font-size:1.1rem;line-height:1.7;}
+
+h1{
+  color:#ff4b6e;
+}
+
+.name{
+  font-size:1.2rem;
+  font-weight:600;
+  color:#ff4b6e;
+  margin-bottom:10px;
+}
+
+p{
+  font-size:1.1rem;
+  line-height:1.7;
+  color:#333;
+}
+
 button{
   background:#ff4b6e;
   color:white;
   border:none;
-  padding:14px 26px;
+  padding:14px 28px;
   font-size:1.1rem;
   border-radius:30px;
   cursor:pointer;
+  margin-top:15px;
+  box-shadow:0 10px 25px rgba(255,75,110,0.4);
 }
-.footer{margin-top:25px;font-weight:600;color:#ff4b6e;}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+.footer{
+  margin-top:25px;
+  font-weight:600;
+  color:#ff4b6e;
+}
+
+/* Floating hearts */
 .heart{
   position:absolute;
   bottom:-40px;
-  font-size:18px;
+  font-size:20px;
   animation:float 10s linear infinite;
 }
+
 @keyframes float{
   0%{transform:translateY(0);opacity:1;}
   100%{transform:translateY(-120vh);opacity:0;}
 }
 </style>
 </head>
+
 <body>
 
+<!-- Background music -->
 <audio autoplay loop>
   <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4e3c62c5b5.mp3" type="audio/mpeg">
 </audio>
 
 <div class="card">
-<h1>Sorry My Love 💕</h1>
-<div class="name">For my beautiful Srijoni Babeee ❤️</div>
+  <h1>Sorry My Love 💕</h1>
+  <div class="name">For my beautiful Srijoni Babeee ❤️</div>
 
-<p>Srijoni, you are the most beautiful feeling of my life.
-Your smile is my peace, your love is my home.</p>
+  <p>
+    Srijoni, you are the most beautiful feeling of my life.
+    Your smile is my peace, your voice is my comfort,
+    and your love is my home.
+  </p>
 
-<p>I know I hurt you and I am truly sorry my love.
-Please forgive me. I promise to love you better,
-understand you more, and never take you for granted.</p>
+  <p>
+    I know I hurt you, and I am truly sorry my love.
+    Please forgive me. I promise to understand you better,
+    care more, and love you the way you deserve.
+  </p>
 
-<button onclick="alert('Thank you my love ❤️')">
-Will you forgive me? 💖
-</button>
+  <button onclick="alert('Thank you my love ❤️ I promise to never hurt you again')">
+    Will you forgive me? 💖
+  </button>
 
-<div class="footer">Forever yours, Aman ❤️</div>
+  <div class="footer">
+    Forever yours, Aman ❤️
+  </div>
 </div>
 
 <script>
 for(let i=0;i<30;i++){
-  let h=document.createElement('div');
-  h.className='heart';
-  h.innerHTML='❤️';
-  h.style.left=Math.random()*100+'vw';
-  h.style.animationDuration=(6+Math.random()*6)+'s';
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="❤️";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(6+Math.random()*6)+"s";
   document.body.appendChild(h);
 }
 </script>
